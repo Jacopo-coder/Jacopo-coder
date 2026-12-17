@@ -33,5 +33,7 @@ I know I am at the very beginning of this journey and still have a lot to learn,
 
 If you want to have a chat about code, share advice, or just connect, feel free to reach out:
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jacopo-bitossi-318b97290/)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jacopobitossi2@gmail.com)
+<p align="left">
+  <a href="https://www.linkedin.com/in/jacopo-bitossi-318b97290/"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
+  <a href="mailto:jacopobitossi2@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
+</p>
